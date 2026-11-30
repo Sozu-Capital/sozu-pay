@@ -33,7 +33,7 @@ For architecture, contracts, or integrations, use the folders below.
 | **00-overview** | Strategy and product: onepager, technical spec, roadmap. Start here. |
 | **01-architecture** | System design: microcredit disbursement E2E, self-custodial auth, org wallet, smart accounts (G vs C), login flow. One canonical smart account: [adr/0004-one-canonical-smart-account.md](adr/0004-one-canonical-smart-account.md). |
 | **02-contracts** | Soroban: disbursement wallet contract, yield router spec, testnet contract addresses (USDC, Blend, factory). |
-| **03-planning** | Execution: 30-day sprint plan, Instawards Week 1 / Week 2 changelogs, NGO disbursement dev plan (MUJERES 2000), production-disbursements tasks, todo. |
+| **03-planning** | Execution: 30-day sprint plan, Instawards Week 1–4 changelogs, November Week 4 closeout, NGO disbursement dev plan (MUJERES 2000), production-disbursements tasks, todo. |
 | **04-integrations** | SDP wallet registration (readiness, operator checklist, local E2E, **testnet + prod domain E2E**, passkey spec); e-commerce widget/API; E2E payout test (recipients persistence, multi-recipient, Classic vs Soroban). |
 | **05-requirements** | Non-functional requirements (performance, availability, compliance), partner PDF (MUJERES 2000 functional requirements). |
 | **06-operations** | Runbooks: local dev, env vars, out-of-scope plug-in points; **repository naming**; SDP NGO deploy overview linked from integrations. |
@@ -48,6 +48,7 @@ For architecture, contracts, or integrations, use the folders below.
 - **Instawards Week 2 (POS & dynamic payments, prod):** [03-planning/INSTAWARDS_WEEK2_POS_CHANGELOG.md](03-planning/INSTAWARDS_WEEK2_POS_CHANGELOG.md)
 - **Instawards Week 3 (redemption analog):** [03-planning/INSTAWARDS_WEEK3_REDEMPTION_ANALOG.md](03-planning/INSTAWARDS_WEEK3_REDEMPTION_ANALOG.md)
 - **Instawards Week 4 (store reconciliation v1):** [03-planning/INSTAWARDS_WEEK4_RECONCILIATION.md](03-planning/INSTAWARDS_WEEK4_RECONCILIATION.md)
+- **Instawards November Week 4 (Liquid Society activation and merchant withdrawal fixes):** [03-planning/INSTAWARDS_NOV_WEEK4_DELIVERABLES.md](03-planning/INSTAWARDS_NOV_WEEK4_DELIVERABLES.md)
 - **Instawards mainnet readiness (one-pager; deploy out of scope):** [03-planning/INSTAWARDS_MAINNET_READINESS.md](03-planning/INSTAWARDS_MAINNET_READINESS.md)
 - **Instawards Section 6 evidence pack (hashes + deliverable links):** [03-planning/INSTAWARDS_SECTION6_EVIDENCE_PACK.md](03-planning/INSTAWARDS_SECTION6_EVIDENCE_PACK.md)
 - **NGO dev plan and milestones:** [03-planning/ngo-disbursement-wallet-dev-plan.md](03-planning/ngo-disbursement-wallet-dev-plan.md)
